@@ -1,0 +1,208 @@
+============================================================
+  FOOTBALL MDP — OPTIMAL POLICY REPORT
+============================================================
+  States  : 49
+  Actions : Carry, Dribble, Pass, Shot
+  Discount: 0.99
+
+  Solver comparison:
+    Max |V_vi - V_pi|  : 0.000914
+    Policy agreement   : 100.0%
+
+============================================================
+  VI  |  Iterations: 52  |  Δ: 0.000098
+============================================================
+
+  State               V*(s)  π*(s)       Q-values
+  -------------- ----------  ----------  ------------------------------
+  z23                0.2027  Shot        Shot=0.2027  Carry=0.1475  Pass=0.0000
+  z30                0.1855  Shot        Shot=0.1856  Dribble=0.1837  Carry=0.1374  Pass=0.1157
+  z31                0.1738  Shot        Shot=0.1738  Carry=0.1130  Dribble=0.0866  Pass=0.0860
+  z14                0.1280  Shot        Shot=0.1280  Pass=0.1066  Carry=0.1052  Dribble=0.0000
+  z15                0.1242  Carry       Carry=0.1242  Dribble=0.1229  Pass=0.0707
+  z22                0.1181  Carry       Carry=0.1181  Dribble=0.1160  Shot=0.0791  Pass=0.0669
+  z29                0.1180  Carry       Carry=0.1180  Pass=0.0766  Shot=0.0247
+  z7                 0.1155  Carry       Carry=0.1156  Dribble=0.1143  Pass=0.0903
+  z6                 0.1130  Dribble     Dribble=0.1131  Carry=0.1073  Pass=0.0884  Shot=0.0066
+  z21                0.1062  Carry       Carry=0.1063  Shot=0.0995  Pass=0.0720  Dribble=0.0351
+  z37                0.0941  Carry       Carry=0.0941  Pass=0.0727  Shot=0.0062  Dribble=0.0000
+  z4                 0.0900  Carry       Carry=0.0901  Dribble=0.0891  Pass=0.0629
+  z47                0.0875  Pass        Pass=0.0875  Dribble=0.0866  Carry=0.0848
+  z36                0.0859  Carry       Carry=0.0860  Dribble=0.0781  Pass=0.0630
+  z28                0.0817  Carry       Carry=0.0817  Dribble=0.0808  Pass=0.0732
+  z39                0.0812  Carry       Carry=0.0812  Pass=0.0808  Dribble=0.0402
+  z5                 0.0802  Pass        Pass=0.0802  Carry=0.0799  Dribble=0.0794
+  z20                0.0798  Pass        Pass=0.0799  Carry=0.0726
+  z38                0.0766  Carry       Carry=0.0766  Dribble=0.0759  Pass=0.0630  Shot=0.0130
+  z12                0.0705  Carry       Carry=0.0705  Pass=0.0545
+  z13                0.0684  Pass        Pass=0.0684  Dribble=0.0677  Carry=0.0654
+  z18                0.0655  Carry       Carry=0.0656  Pass=0.0415
+  z19                0.0630  Pass        Pass=0.0631  Carry=0.0624  Dribble=0.0624
+  z35                0.0610  Carry       Carry=0.0610  Dribble=0.0604  Pass=0.0586
+  z45                0.0594  Pass        Pass=0.0595  Dribble=0.0588  Carry=0.0552
+  z17                0.0589  Carry       Carry=0.0589  Dribble=0.0583  Pass=0.0407
+  z44                0.0579  Carry       Carry=0.0579  Dribble=0.0557  Pass=0.0476
+  z26                0.0575  Carry       Carry=0.0576  Pass=0.0520
+  z27                0.0560  Pass        Pass=0.0560  Carry=0.0534  Dribble=0.0277
+  z34                0.0558  Pass        Pass=0.0558  Carry=0.0535
+  z25                0.0558  Pass        Pass=0.0558  Carry=0.0483
+  z40                0.0557  Pass        Pass=0.0557  Carry=0.0544
+  z2                 0.0556  Carry       Carry=0.0556  Dribble=0.0523  Pass=0.0399
+  z42                0.0550  Pass        Pass=0.0550  Dribble=0.0544  Carry=0.0539
+  z16                0.0548  Carry       Carry=0.0548  Pass=0.0415
+  z46                0.0540  Pass        Pass=0.0540  Carry=0.0458
+  z10                0.0540  Pass        Pass=0.0540  Carry=0.0504
+  z33                0.0538  Pass        Pass=0.0539  Carry=0.0529  Dribble=0.0526
+  z41                0.0538  Carry       Carry=0.0538  Pass=0.0315
+  z24                0.0531  Carry       Carry=0.0532  Pass=0.0432
+  z9                 0.0528  Carry       Carry=0.0529  Pass=0.0427
+  z11                0.0523  Carry       Carry=0.0524  Pass=0.0397
+  z32                0.0521  Carry       Carry=0.0521  Pass=0.0356
+  z43                0.0513  Carry       Carry=0.0513  Dribble=0.0507  Pass=0.0495
+  z3                 0.0495  Carry       Carry=0.0496  Pass=0.0476
+  z1                 0.0481  Carry       Carry=0.0482  Dribble=0.0476  Pass=0.0316
+  z0                 0.0383  Pass        Pass=0.0384  Carry=0.0380
+  z8                 0.0379  Pass        Pass=0.0380  Carry=0.0377
+  turnover           0.0000  —           absorbing
+
+============================================================
+  PI  |  Iterations: 5  |  Δ: 0.000000
+============================================================
+
+  State               V*(s)  π*(s)       Q-values
+  -------------- ----------  ----------  ------------------------------
+  z23                0.2029  Shot        Shot=0.2029  Carry=0.1477  Pass=0.0000
+  z30                0.1858  Shot        Shot=0.1858  Dribble=0.1840  Carry=0.1377  Pass=0.1159
+  z31                0.1739  Shot        Shot=0.1739  Carry=0.1132  Dribble=0.0867  Pass=0.0861
+  z14                0.1282  Shot        Shot=0.1282  Pass=0.1069  Carry=0.1056  Dribble=0.0000
+  z15                0.1245  Carry       Carry=0.1245  Dribble=0.1232  Pass=0.0708
+  z22                0.1185  Carry       Carry=0.1185  Dribble=0.1166  Shot=0.0792  Pass=0.0670
+  z29                0.1183  Carry       Carry=0.1183  Pass=0.0768  Shot=0.0247
+  z7                 0.1162  Carry       Carry=0.1162  Dribble=0.1151  Pass=0.0907
+  z6                 0.1139  Dribble     Dribble=0.1139  Carry=0.1081  Pass=0.0890  Shot=0.0066
+  z21                0.1065  Carry       Carry=0.1065  Shot=0.0999  Pass=0.0722  Dribble=0.0351
+  z37                0.0943  Carry       Carry=0.0943  Pass=0.0729  Shot=0.0062  Dribble=0.0000
+  z4                 0.0907  Carry       Carry=0.0907  Dribble=0.0898  Pass=0.0633
+  z47                0.0876  Pass        Pass=0.0876  Dribble=0.0867  Carry=0.0850
+  z36                0.0864  Carry       Carry=0.0864  Dribble=0.0786  Pass=0.0632
+  z28                0.0820  Carry       Carry=0.0820  Dribble=0.0812  Pass=0.0735
+  z39                0.0814  Carry       Carry=0.0814  Pass=0.0809  Dribble=0.0403
+  z5                 0.0806  Pass        Pass=0.0806  Carry=0.0803  Dribble=0.0798
+  z20                0.0802  Pass        Pass=0.0802  Carry=0.0730
+  z38                0.0768  Carry       Carry=0.0768  Dribble=0.0760  Pass=0.0632  Shot=0.0130
+  z12                0.0709  Carry       Carry=0.0709  Pass=0.0547
+  z13                0.0687  Pass        Pass=0.0687  Dribble=0.0681  Carry=0.0657
+  z18                0.0660  Carry       Carry=0.0660  Pass=0.0418
+  z19                0.0634  Pass        Pass=0.0634  Dribble=0.0628  Carry=0.0628
+  z35                0.0613  Carry       Carry=0.0613  Dribble=0.0607  Pass=0.0589
+  z45                0.0596  Pass        Pass=0.0596  Dribble=0.0591  Carry=0.0554
+  z17                0.0596  Carry       Carry=0.0596  Dribble=0.0590  Pass=0.0412
+  z44                0.0582  Carry       Carry=0.0582  Dribble=0.0560  Pass=0.0478
+  z26                0.0580  Carry       Carry=0.0580  Pass=0.0523
+  z27                0.0563  Pass        Pass=0.0563  Carry=0.0537  Dribble=0.0279
+  z2                 0.0563  Carry       Carry=0.0563  Dribble=0.0531  Pass=0.0403
+  z25                0.0562  Pass        Pass=0.0562  Carry=0.0487
+  z34                0.0562  Pass        Pass=0.0562  Carry=0.0538
+  z40                0.0560  Pass        Pass=0.0560  Carry=0.0547
+  z16                0.0555  Carry       Carry=0.0555  Pass=0.0418
+  z42                0.0553  Pass        Pass=0.0553  Dribble=0.0547  Carry=0.0542
+  z10                0.0544  Pass        Pass=0.0544  Carry=0.0509
+  z33                0.0542  Pass        Pass=0.0542  Carry=0.0534  Dribble=0.0533
+  z41                0.0542  Carry       Carry=0.0542  Pass=0.0317
+  z46                0.0542  Pass        Pass=0.0542  Carry=0.0459
+  z24                0.0538  Carry       Carry=0.0538  Pass=0.0436
+  z9                 0.0536  Carry       Carry=0.0536  Pass=0.0432
+  z11                0.0528  Carry       Carry=0.0528  Pass=0.0399
+  z32                0.0526  Carry       Carry=0.0526  Pass=0.0359
+  z43                0.0515  Carry       Carry=0.0515  Dribble=0.0510  Pass=0.0498
+  z3                 0.0499  Carry       Carry=0.0499  Pass=0.0480
+  z1                 0.0490  Carry       Carry=0.0490  Dribble=0.0485  Pass=0.0320
+  z0                 0.0389  Pass        Pass=0.0389  Carry=0.0385
+  z8                 0.0384  Pass        Pass=0.0384  Carry=0.0382
+  turnover           0.0000  —           absorbing
+
+============================================================
+  POLICY DEVIATIONS — VI
+  Zones where optimal π* ≠ actual most-frequent action
+============================================================
+  27 deviation(s) out of 48 observed zones
+
+  State               V*(s)      Actual     Optimal  Counts
+  -------------- ----------  ----------  ----------  ------------------------------
+  z30                0.1855       Carry        Shot  Carry:8  Pass:7  Shot:4  Dribble:2
+  z14                0.1280        Pass        Shot  Pass:12  Carry:10  Shot:4  Dribble:2
+  z15                0.1242        Pass       Carry  Pass:7  Carry:3  Dribble:1
+  z29                0.1180        Pass       Carry  Pass:21  Carry:14  Shot:1
+  z7                 0.1155        Pass       Carry  Pass:18  Carry:7  Dribble:1
+  z6                 0.1130       Carry     Dribble  Carry:13  Pass:9  Dribble:2  Shot:1
+  z21                0.1062        Pass       Carry  Pass:20  Carry:17  Dribble:3  Shot:1
+  z37                0.0941        Pass       Carry  Pass:10  Carry:10  Shot:1  Dribble:1
+  z4                 0.0900        Pass       Carry  Pass:37  Carry:17  Dribble:1
+  z36                0.0859        Pass       Carry  Pass:22  Carry:15  Dribble:4
+  z28                0.0817        Pass       Carry  Pass:21  Carry:19  Dribble:1
+  z39                0.0812        Pass       Carry  Pass:5  Dribble:2  Carry:2
+  z38                0.0766        Pass       Carry  Pass:11  Carry:9  Dribble:2  Shot:1
+  z18                0.0655        Pass       Carry  Pass:24  Carry:10
+  z17                0.0589        Pass       Carry  Pass:18  Carry:9  Dribble:1
+  z26                0.0575        Pass       Carry  Pass:18  Carry:11
+  z2                 0.0556        Pass       Carry  Pass:17  Carry:14  Dribble:1
+  z42                0.0550       Carry        Pass  Carry:20  Pass:20  Dribble:1
+  z16                0.0548        Pass       Carry  Pass:19  Carry:12
+  z33                0.0538       Carry        Pass  Carry:11  Pass:10  Dribble:1
+  z41                0.0538        Pass       Carry  Pass:7  Carry:2
+  z24                0.0531        Pass       Carry  Pass:28  Carry:10
+  z9                 0.0528        Pass       Carry  Pass:13  Carry:12
+  z32                0.0521        Pass       Carry  Pass:9  Carry:6
+  z43                0.0513        Pass       Carry  Pass:28  Carry:23  Dribble:3
+  z3                 0.0495        Pass       Carry  Pass:22  Carry:14
+  z1                 0.0481        Pass       Carry  Pass:21  Carry:12  Dribble:2
+
+  Deviation breakdown (actual → optimal):
+    Pass       → Carry       (22 zone(s))
+    Carry      → Pass        (2 zone(s))
+    Carry      → Shot        (1 zone(s))
+    Pass       → Shot        (1 zone(s))
+    Carry      → Dribble     (1 zone(s))
+
+============================================================
+  POLICY DEVIATIONS — PI
+  Zones where optimal π* ≠ actual most-frequent action
+============================================================
+  27 deviation(s) out of 48 observed zones
+
+  State               V*(s)      Actual     Optimal  Counts
+  -------------- ----------  ----------  ----------  ------------------------------
+  z30                0.1858       Carry        Shot  Carry:8  Pass:7  Shot:4  Dribble:2
+  z14                0.1282        Pass        Shot  Pass:12  Carry:10  Shot:4  Dribble:2
+  z15                0.1245        Pass       Carry  Pass:7  Carry:3  Dribble:1
+  z29                0.1183        Pass       Carry  Pass:21  Carry:14  Shot:1
+  z7                 0.1162        Pass       Carry  Pass:18  Carry:7  Dribble:1
+  z6                 0.1139       Carry     Dribble  Carry:13  Pass:9  Dribble:2  Shot:1
+  z21                0.1065        Pass       Carry  Pass:20  Carry:17  Dribble:3  Shot:1
+  z37                0.0943        Pass       Carry  Pass:10  Carry:10  Shot:1  Dribble:1
+  z4                 0.0907        Pass       Carry  Pass:37  Carry:17  Dribble:1
+  z36                0.0864        Pass       Carry  Pass:22  Carry:15  Dribble:4
+  z28                0.0820        Pass       Carry  Pass:21  Carry:19  Dribble:1
+  z39                0.0814        Pass       Carry  Pass:5  Dribble:2  Carry:2
+  z38                0.0768        Pass       Carry  Pass:11  Carry:9  Dribble:2  Shot:1
+  z18                0.0660        Pass       Carry  Pass:24  Carry:10
+  z17                0.0596        Pass       Carry  Pass:18  Carry:9  Dribble:1
+  z26                0.0580        Pass       Carry  Pass:18  Carry:11
+  z2                 0.0563        Pass       Carry  Pass:17  Carry:14  Dribble:1
+  z16                0.0555        Pass       Carry  Pass:19  Carry:12
+  z42                0.0553       Carry        Pass  Carry:20  Pass:20  Dribble:1
+  z33                0.0542       Carry        Pass  Carry:11  Pass:10  Dribble:1
+  z41                0.0542        Pass       Carry  Pass:7  Carry:2
+  z24                0.0538        Pass       Carry  Pass:28  Carry:10
+  z9                 0.0536        Pass       Carry  Pass:13  Carry:12
+  z32                0.0526        Pass       Carry  Pass:9  Carry:6
+  z43                0.0515        Pass       Carry  Pass:28  Carry:23  Dribble:3
+  z3                 0.0499        Pass       Carry  Pass:22  Carry:14
+  z1                 0.0490        Pass       Carry  Pass:21  Carry:12  Dribble:2
+
+  Deviation breakdown (actual → optimal):
+    Pass       → Carry       (22 zone(s))
+    Carry      → Pass        (2 zone(s))
+    Carry      → Shot        (1 zone(s))
+    Pass       → Shot        (1 zone(s))
+    Carry      → Dribble     (1 zone(s))
